@@ -1,0 +1,19 @@
+import java.util.*;
+class Main{
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+         int n=sc.nextInt();
+         System.out.println("Inside Constructor");
+         long a=n*n;
+         System.out.println("square = "+a);
+         double b=Math.sqrt(n);
+         System.out.print("square root = ");
+         System.out.printf("%.5f",b);
+         System.out.println();
+         long c=n*n*n;
+         System.out.println("cube = "+c);
+         double d=Math.cbrt(n);
+         System.out.print("cube root = ");
+         System.out.printf("%.5f",d);
+    }
+}
